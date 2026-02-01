@@ -1,0 +1,28 @@
+{
+    "nextPaletteID": 1,
+    "palettes": {
+        "custom0": {
+            "id": "custom0",
+            "name": "Personalizado",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#FF2121",
+                "#803E00",
+                "#FF8135",
+                "#FFF609",
+                "#249CA3",
+                "#78DC52",
+                "#003FAD",
+                "#73B6BF",
+                "#FECF9A",
+                "#8C5D26",
+                "#5C406c",
+                "#002885",
+                "#005F8F",
+                "#000000"
+            ],
+            "custom": true
+        }
+    }
+}
